@@ -58,14 +58,13 @@ cat /dev/ttyACM1
 socat -d -d /dev/ttyACM1,b115200,raw,echo=0 -
 
 
-
 ```
 
 
 ## References
 
-- [Humanoid-2024 ROS Environment](https://github.com/mcgill-robotics/Humanoid-2024)
-- [Humanoid-Unity-Sim](https://gitlab.cs.mcgill.ca/adange8/Humanoid-Unity-Sim)
-- [Humanoid-MuJoCo](https://github.com/mcgill-robotics/Humanoid-MuJoCo)
-- [Humanoid Firmware](https://github.com/mcgill-robotics/humanoid-firmware)
-- [MuJoCo MPC](https://github.com/google-deepmind/mujoco_mpc)
+- [Humanoid-2024 ROS Environment](https://github.com/mcgill-robotics/Humanoid-2024) - https://github.com/mcgill-robotics/Humanoid-2024
+- [Humanoid-Unity-Sim](https://gitlab.cs.mcgill.ca/adange8/Humanoid-Unity-Sim) - https://gitlab.cs.mcgill.ca/adange8/Humanoid-Unity-Sim
+- [Humanoid-MuJoCo](https://github.com/mcgill-robotics/Humanoid-MuJoCo) - https://github.com/mcgill-robotics/Humanoid-MuJoCo
+- [Humanoid Firmware](https://github.com/mcgill-robotics/humanoid-firmware) - https://github.com/mcgill-robotics/humanoid-firmware
+- [MuJoCo MPC](https://github.com/google-deepmind/mujoco_mpc) - https://github.com/google-deepmind/mujoco_mpc
