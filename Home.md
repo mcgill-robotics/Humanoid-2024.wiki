@@ -28,19 +28,23 @@ Hosted on [GitLab](https://gitlab.cs.mcgill.ca/adange8/Humanoid-Unity-Sim)\
 rosrun rosserial_python serial_node.py /dev/ttyACM0
 
 rostopic pub -1 /servosCommand humanoid_msgs/ServoCommand "{
-  right_shoulder_pitch: 30.0,
-  right_shoulder_roll: 45.0,
-  right_elbow: 60.0,
-  left_shoulder_pitch: 30.0,
-  left_shoulder_roll: 45.0,
-  left_elbow: 60.0,
-  left_hip_roll: 15.0,
-  left_hip_pitch: 20.0,
-  left_knee: 25.0,
-  right_hip_roll: 15.0,
-  right_hip_pitch: 20.0,
-  right_knee: 25.0
+  left_knee: 180.0,
+  left_hip_roll: 180.0,
+  left_hip_pitch: 180.0,
+  
+  left_elbow: 180.0,
+  left_shoulder_roll: 180.0,
+  left_shoulder_pitch: 180.0,
+  
+  right_knee: 180.0,
+  right_hip_roll: 180.0,
+  right_hip_pitch: 180.0,
+  
+  right_elbow: 180.0,
+  right_shoulder_roll: 180.0,
+  right_shoulder_pitch: 180.0
 }"
+
 ```
 
 ```
